@@ -45,4 +45,4 @@ When the program starts, users are presented with a menu of task management opti
 The purpose of this project is to apply Java programming skills to develop a functional application. It demonstrates how Java can be used to organize information, manage user input, and save data for future use.
 
 ## Author
-A'T
+A'Tayvia Nelson
